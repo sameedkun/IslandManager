@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Simple launcher icon: a black pill (the island) on a blue circle. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#007AFF"
+        android:pathData="M54,4a50,50 0,1 1,0 100a50,50 0,1 1,0 -100z" />
+    <path
+        android:fillColor="#000000"
+        android:pathData="M34,40h40a14,14 0,0 1,0 28h-40a14,14 0,0 1,0 -28z" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M40,54a6,6 0,1 1,12 0a6,6 0,1 1,-12 0z" />
+</vector>
